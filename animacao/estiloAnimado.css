@@ -1,0 +1,56 @@
+﻿body
+{
+    animation-name: bg;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+html, body {
+    width: 100%;
+    height: 100%;
+}
+p{
+    font-size: 100px;
+    color: orangered;
+    font-family: 'Comic Sans MS';
+    text-align: center;
+    animation-name: mudacor;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.barcoanimado img {
+    padding-top: 5%;
+    /*passo 1*/
+    display: block;
+    animation-name: barcodefogo;
+    animation-duration: 5s;
+    /*passo 2*/
+    animation-iteration-count: infinite;
+    /*passo 3*/
+    animation-direction: normal; /*alternate*/
+    /*passo 4*/
+    animation-timing-function: ease;
+}
+
+/*Animação*/
+@keyframes barcodefogo{
+    0%{margin-left: 0%;}
+    25%{margin-left: 80%;transform: scaleX(1);}
+    /*passo 2*/
+    50%{margin-left: 80%;transform: scaleX(-1);}
+    75%{margin-left: 0%;transform: scaleX(-1);}
+    100%{margin-left: 0%;transform: scaleX(1);}
+}
+@keyframes mudacor{
+    0%{color:aliceblue}
+    25%{color:forestgreen}
+    50%{color:red}
+    100%{color:yellow}
+}
+@keyframes bg{
+    0%{background-image:url(https://img.freepik.com/vetores-gratis/fundo-de-curva-azul_53876-113112.jpg?semt=ais_hybrid&w=740)}
+    25%{background-image:url(https://img.freepik.com/vetores-premium/modelo-geometrico-para-banner-do-site_230610-400.jpg?semt=ais_hybrid&w=740)}
+    50%{background-image:url(https://img.freepik.com/vetores-gratis/design-de-fundo-de-arco-iris-em-aquarela_23-2149573252.jpg?semt=ais_items_boosted&w=740)}
+    75%{background-image:url(https://img.freepik.com/vetores-gratis/resumo-de-onda-moderna-de-fundo-colorido-roxo-gradiente_343694-2280.jpg?ga=GA1.1.1988484271.1748649972&semt=ais_hybrid&w=740)}
+    100%{background-image:url(https://img.freepik.com/vetores-gratis/plano-de-fundo-colorido-fluxo-dinamico_52683-42964.jpg?ga=GA1.1.1988484271.1748649972&semt=ais_hybrid&w=740)}
+}
